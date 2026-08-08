@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MORINGA HOUSE | Be Healthy, Choose Moringa</title>
+  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Fixed Navigation Bar -->
+  <nav class="navbar">
+    <a href="#" class="nav-brand">
+      <img src="moringa_logo.svg?v=4" alt="MORINGA HOUSE Logo" class="nav-logo-img">
+      <div class="nav-brand-text">
+        <div class="nav-brand-title">MORINGA <span>HOUSE</span></div>
+        <div class="nav-brand-tagline">Be Healthy, Choose Moringa</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#science">Why Moringa</a></li>
+      <li><a href="#podcasts">Podcasts</a></li>
+      <li><a href="#recipes">Recipes</a></li>
+      <li><a href="#shorts">Shorts & Reels</a></li>
+      <li><a href="#tree-parts">Miracle Tree</a></li>
+      <li><a href="#nursery" style="color:var(--accent-olive-logo); font-weight:700;">🌱 Nursery Store</a></li>
+    </ul>
+    <button class="cart-btn-trigger" id="cartTrigger">
+      🛒 Cart <span class="cart-badge" id="cartBadge">0</span>
+    </button>
+  </nav>
+
+  <!-- Hero Section & Company About -->
+  <header id="about" class="hero-container">
+    <div class="hero-text">
+      <div style="display:inline-block; background:rgba(102,124,26,0.12); border:1px solid var(--border-gold); padding:0.35rem 0.9rem; border-radius:9999px; font-size:0.8rem; font-weight:800; color:var(--accent-olive-logo); margin-bottom:1rem;">
+        🌱 BE HEALTHY, CHOOSE MORINGA
+      </div>
+      <h1>Welcome to <span>MORINGA HOUSE</span></h1>
+      <p>
+        Bringing India's ancient Miracle Tree directly from pristine organic farms to your daily wellness routine. Pure, shade-dried, and nutrient-dense superfoods for a healthier life.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">Shop Pure Powder & Products</a>
+        <a href="#nursery" class="btn btn-gold">🌱 Buy Live Plants & Seeds</a>
+      </div>
+    </div>
+    <div class="hero-image-box">
+      <img src="hero.jpg" alt="MORINGA HOUSE Packaging">
+    </div>
+  </header>
+
+  <!-- Omnichannel Availability Ribbon -->
+  <div class="availability-ribbon">
+    <h4 style="color:var(--text-muted); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em;">
+      Where You Can Find MORINGA HOUSE Globally & Domestically
+    </h4>
+    <div class="availability-logos">
+      <div class="avail-tag">📦 Amazon India & Prime</div>
+      <div class="avail-tag">✈️ Amazon Global (USA / EU FBA)</div>
+      <div class="avail-tag">🛍️ Meesho Superfood Store</div>
+      <div class="avail-tag">🌐 Official Direct Store (This Website)</div>
+      <div class="avail-tag">🏪 Selected Organic Supermarkets</div>
+    </div>
+  </div>
+
+  <!-- Section 2: Products Showcase -->
+  <section id="products" class="section">
+    <div class="section-header">
+      <div class="section-subtitle">Pure Superfood Formats</div>
+      <h2 class="section-title">Our Premium Moringa House Range</h2>
+      <p class="section-desc">Hand-picked, shade-dried under 40°C, and laboratory certified for maximum chlorophyll and nutrition retention.</p>
+    </div>
+
+    <div class="product-grid">
+      
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div>
+          <span class="product-badge">#1 BEST SELLER</span>
+          <h3 class="product-title">Organic Shade-Dried Leaf Powder (250g)</h3>
+          <div class="product-price">₹399 / $8.99</div>
+          <p class="product-desc">100% pure, raw, vibrant green Moringa leaf powder. Rich in 92 nutrients and 46 antioxidants.</p>
+        </div>
+        <button onclick="addToCart('Organic Leaf Powder (250g)', 399, 8.99)" class="btn btn-primary" style="width:100%;">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div>
+          <span class="product-badge">VEGAN CAPSULES</span>
+          <h3 class="product-title">Pure Moringa Leaf Capsules (90 Caps)</h3>
+          <div class="product-price">₹499 / $11.50</div>
+          <p class="product-desc">Convenient daily micro-dosing. 500mg per vegan capsule for natural stamina and mental clarity.</p>
+        </div>
+        <button onclick="addToCart('Moringa Leaf Capsules (90s)', 499, 11.50)" class="btn btn-primary" style="width:100%;">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div>
+          <span class="product-badge">DETOX TEA</span>
+          <h3 class="product-title">Organic Moringa & Mint Herbal Tea</h3>
+          <div class="product-price">₹299 / $6.99</div>
+          <p class="product-desc">Caffeine-free herbal blend of dried moringa leaves, white moringa flowers, and peppermint.</p>
+        </div>
+        <button onclick="addToCart('Moringa Mint Herbal Tea', 299, 6.99)" class="btn btn-primary" style="width:100%;">
+          Add to Cart
+        </button>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <div>
+          <span class="product-badge">BEAUTY & SKIN</span>
+          <h3 class="product-title">Cold-Pressed Moringa Seed Oil (30ml)</h3>
+          <div class="product-price">₹799 / $18.00</div>
+          <p class="product-desc">Ancient Ayurvedic Ben Oil pressed from organic seeds. Rejuvenates skin, combats fine lines, and hydrates scalp.</p>
+        </div>
+        <button onclick="addToCart('Moringa Seed Oil (30ml)', 799, 18.00)" class="btn btn-primary" style="width:100%;">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section 3: Why Moringa & Educational Science -->
+  <section id="science" class="section" style="background:var(--bg-secondary); border-y:1px solid var(--border-color); border-radius:32px;">
+    <div class="section-header">
+      <div class="section-subtitle">Science & Health Benefits</div>
+      <h2 class="section-title">Why Moringa Import & Global Demand is Exploding</h2>
+      <p class="section-desc">Known as the "Tree of Life", Moringa oleifera outranks almost every western superfood in nutrient density.</p>
+    </div>
+
+    <div class="nutrient-grid">
+      <div class="nutrient-card">
+        <div class="nutrient-num">7x</div>
+        <div class="nutrient-label">More Vitamin C than Oranges</div>
+      </div>
+      <div class="nutrient-card">
+        <div class="nutrient-num">4x</div>
+        <div class="nutrient-label">More Calcium than Milk</div>
+      </div>
+      <div class="nutrient-card">
+        <div class="nutrient-num">4x</div>
+        <div class="nutrient-label">More Vitamin A than Carrots</div>
+      </div>
+      <div class="nutrient-card">
+        <div class="nutrient-num">3x</div>
+        <div class="nutrient-label">More Potassium than Bananas</div>
+      </div>
+      <div class="nutrient-card">
+        <div class="nutrient-num">2x</div>
+        <div class="nutrient-label">More Protein than Yogurt</div>
+      </div>
+      <div class="nutrient-card">
+        <div class="nutrient-num">92</div>
+        <div class="nutrient-label">Nutrients & 46 Antioxidants</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: YouTube Podcasts & Expert Videos -->
+  <section id="podcasts" class="section">
+    <div class="section-header">
+      <div class="section-subtitle">Watch & Learn</div>
+      <h2 class="section-title">Moringa House Podcasts & Expert Insights</h2>
+      <p class="section-desc">Deep-dive discussions with Ayurvedic doctors, nutritionists, and global wellness leaders.</p>
+    </div>
+
+    <div class="video-grid">
+      
+      <div class="video-card" onclick="playVideoModal('Doctor Explains Daily Moringa')">
+        <div class="video-thumbnail">
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <h4 class="video-title">🎙️ Podcast #1: "What Happens When You Replace Coffee with Moringa for 30 Days"</h4>
+          <div class="video-meta">Featuring Dr. A. Sharma (Ayurvedic Physician) • 24 Min</div>
+        </div>
+      </div>
+
+      <div class="video-card" onclick="playVideoModal('Global Superfood Export Revolution')">
+        <div class="video-thumbnail">
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <h4 class="video-title">🌍 Podcast #2: "Why America & Europe are Importing Indian Moringa at Record Speeds"</h4>
+          <div class="video-meta">Global Wellness Trends & Import Science • 18 Min</div>
+        </div>
+      </div>
+
+      <div class="video-card" onclick="playVideoModal('Inside Our Shade-Drying Farm')">
+        <div class="video-thumbnail">
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <h4 class="video-title">🌱 Farm Documentary: "From Farm to Pouch - The Purity of Shade Drying"</h4>
+          <div class="video-meta">Live Tour of MORINGA HOUSE Organic Farms • 12 Min</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section 5: Moringa Culinary & Recipes -->
+  <section id="recipes" class="section">
+    <div class="section-header">
+      <div class="section-subtitle">Delicious & Healthy</div>
+      <h2 class="section-title">Moringa House Kitchen & Culinary Dishes</h2>
+      <p class="section-desc">Easy recipes to incorporate pure Moringa powder into your daily meals.</p>
+    </div>
+
+    <div style="display:flex; justify-content:center; gap:0.75rem; margin-bottom:2rem; flex-wrap:wrap;">
+      <button class="btn btn-outline recipe-filter-btn" data-cat="all">All Dishes</button>
+      <button class="btn btn-outline recipe-filter-btn" data-cat="smoothies">Smoothies & Drinks</button>
+      <button class="btn btn-outline recipe-filter-btn" data-cat="mains">Main Courses</button>
+      <button class="btn btn-outline recipe-filter-btn" data-cat="snacks">Energy Snacks</button>
+    </div>
+
+    <div class="product-grid">
+      
+      <div class="product-card recipe-card" data-cat="smoothies">
+        <h4 style="color:var(--accent-olive-logo); font-size:0.8rem; font-weight:800;">SMOOTHIE BOWL</h4>
+        <h3 class="product-title">Emerald Moringa Detox Bowl</h3>
+        <p class="product-desc">1 tsp MORINGA HOUSE Powder + 1 Frozen Banana + 1/2 cup Coconut Milk + Topped with Chia seeds & Berries.</p>
+      </div>
+
+      <div class="product-card recipe-card" data-cat="smoothies">
+        <h4 style="color:var(--accent-gold); font-size:0.8rem; font-weight:800;">MORNING DRINK</h4>
+        <h3 class="product-title">Moringa Honey Matcha Latte</h3>
+        <p class="product-desc">1 tsp Moringa Powder whisked into warm oat milk with 1 tsp raw wild honey and a pinch of cinnamon.</p>
+      </div>
+
+      <div class="product-card recipe-card" data-cat="mains">
+        <h4 style="color:var(--accent-emerald); font-size:0.8rem; font-weight:800;">PASTA & SAUCE</h4>
+        <h3 class="product-title">Moringa Basil Garlic Pesto</h3>
+        <p class="product-desc">Blend fresh basil, walnuts, olive oil, garlic, parmesan, and 2 tbsp Moringa powder. Serve with whole wheat pasta.</p>
+      </div>
+
+      <div class="product-card recipe-card" data-cat="snacks">
+        <h4 style="color:var(--accent-olive-logo); font-size:0.8rem; font-weight:800;">NO-BAKE BITES</h4>
+        <h3 class="product-title">Moringa Date & Almond Energy Balls</h3>
+        <p class="product-desc">Medjool dates, almonds, chia seeds, and 2 tbsp Moringa powder rolled into nutrient-dense snack bites.</p>
+      </div>
+
+      <div class="product-card recipe-card" data-cat="mains">
+        <h4 style="color:var(--accent-gold); font-size:0.8rem; font-weight:800;">TRADITIONAL CURRY</h4>
+        <h3 class="product-title">Moringa Drumstick Sambar</h3>
+        <p class="product-desc">Authentic South Indian lentil stew cooked with tender fresh Moringa drumsticks (pods), tamarind, and aromatic spices.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section 6: Shorts & Reels Feed -->
+  <section id="shorts" class="section">
+    <div class="section-header">
+      <div class="section-subtitle">Trending Videos</div>
+      <h2 class="section-title">YouTube Shorts & Instagram Reels</h2>
+      <p class="section-desc">Quick 15-second routine videos, recipe tutorials, and health hacks.</p>
+    </div>
+
+    <div class="shorts-grid">
+      <div class="video-card" onclick="playVideoModal('14 Day Moringa Transformation')">
+        <div class="video-thumbnail" style="height:260px;">
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <h4 class="video-title">⚡ "Take 1 tsp Moringa daily for 14 days"</h4>
+          <div class="video-meta">Instagram Reel • 1.2M Views</div>
+        </div>
+      </div>
+
+      <div class="video-card" onclick="playVideoModal('Moringa vs Matcha Showdown')">
+        <div class="video-thumbnail" style="height:260px;">
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <h4 class="video-title">🍵 "Moringa vs Matcha: Which is superior?"</h4>
+          <div class="video-meta">YouTube Short • 850K Views</div>
+        </div>
+      </div>
+
+      <div class="video-card" onclick="playVideoModal('Harvesting Moringa Flowers')">
+        <div class="video-thumbnail" style="height:260px;">
+          <div class="play-icon">▶</div>
+        </div>
+        <div class="video-info">
+          <h4 class="video-title">🌸 "Harvesting & Brewing Moringa Flower Tea"</h4>
+          <div class="video-meta">Instagram Reel • 420K Views</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Miracle Tree Utilization (Whole Tree Exploration) -->
+  <section id="tree-parts" class="section" style="background:var(--bg-secondary); border-radius:32px; padding:3.5rem 2rem;">
+    <div class="section-header">
+      <div class="section-subtitle">Zero-Waste Agriculture</div>
+      <h2 class="section-title">The Complete Miracle Tree: Uses Beyond Leaves</h2>
+      <p class="section-desc">Every single part of the Moringa oleifera tree has exceptional nutritional, culinary, and medicinal value.</p>
+    </div>
+
+    <div class="tree-grid">
+      
+      <div class="tree-card">
+        <div class="tree-part-icon">🥦</div>
+        <h3 style="color:var(--text-main); font-size:1.2rem; margin-bottom:0.4rem;">Drumsticks (Pods)</h3>
+        <p style="color:var(--text-muted); font-size:0.875rem;">
+          Rich in dietary fiber and Vitamin C. Essential ingredient in Indian curries, sambar, and soups. Promotes digestive wellness.
+        </p>
+      </div>
+
+      <div class="tree-card">
+        <div class="tree-part-icon">🌸</div>
+        <h3 style="color:var(--text-main); font-size:1.2rem; margin-bottom:0.4rem;">Moringa Flowers</h3>
+        <p style="color:var(--text-muted); font-size:0.875rem;">
+          Delicate white blossoms filled with nectar. Used for brewing calming herbal teas, honey infusion, or cooked as flower pakoras/fritters.
+        </p>
+      </div>
+
+      <div class="tree-card">
+        <div class="tree-part-icon">🌰</div>
+        <h3 style="color:var(--text-main); font-size:1.2rem; margin-bottom:0.4rem;">Moringa Seeds</h3>
+        <p style="color:var(--text-muted); font-size:0.875rem;">
+          Seeds contain 40% edible Ben Oil. Used for skin anti-aging serums. Crushed seeds naturally clarify and purify drinking water.
+        </p>
+      </div>
+
+      <div class="tree-card">
+        <div class="tree-part-icon">🪴</div>
+        <h3 style="color:var(--text-main); font-size:1.2rem; margin-bottom:0.4rem;">Roots & Tree Bark</h3>
+        <p style="color:var(--text-muted); font-size:0.875rem;">
+          Utilized in traditional Ayurvedic formulations for joint health, inflammation relief, and natural antimicrobial preparations.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section 8: Direct Nursery & Plant Store -->
+  <section id="nursery" class="section">
+    <div class="section-header">
+      <div class="section-subtitle">Buy Direct From Our Nursery</div>
+      <h2 class="section-title">🌱 Live Plants, Seeds & Fresh Produce</h2>
+      <p class="section-desc">Grow your own Moringa Miracle Tree at home or order farm-fresh leaves directly to your kitchen!</p>
+    </div>
+
+    <div class="nursery-hero">
+      <div>
+        <span class="product-badge">NURSERY SPECIAL</span>
+        <h2 style="color:var(--text-main); font-size:1.75rem; margin-top:0.5rem; margin-bottom:0.75rem;">Grow Your Own Miracle Tree at Home</h2>
+        <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:1.5rem;">
+          Moringa grows extremely fast in pots or gardens! Harvest your own fresh, organic leaves every single week right from your balcony.
+        </p>
+        <button onclick="addToCart('Potted Live Moringa Tree Sapling', 299, 6.99)" class="btn btn-primary">
+          🪴 Order Live Sapling (₹299 / $6.99)
+        </button>
+      </div>
+      <div>
+        <img src="nursery.jpg" alt="Moringa Nursery Plants" style="width:100%; border-radius:18px; border:2px solid var(--border-color);">
+      </div>
+    </div>
+
+    <div class="product-grid">
+      
+      <div class="product-card">
+        <span class="product-badge">ORGANIC SEEDS</span>
+        <h3 class="product-title">PKM-1 Organic Moringa Seeds (100 Seeds)</h3>
+        <div class="product-price">₹199 / $4.99</div>
+        <p class="product-desc">High-yielding, fast-germinating PKM-1 variety seeds. 95%+ germination rate. Grow trees easily at home.</p>
+        <button onclick="addToCart('PKM-1 Organic Seeds (100 Seeds)', 199, 4.99)" class="btn btn-primary" style="width:100%;">
+          Add Seeds to Cart
+        </button>
+      </div>
+
+      <div class="product-card">
+        <span class="product-badge">FARM FRESH</span>
+        <h3 class="product-title">Farm-Fresh Organic Leaves (500g Bunch)</h3>
+        <div class="product-price">₹149 / $3.50</div>
+        <p class="product-desc">Freshly harvested raw Moringa leaves delivered in eco cold-packs for cooking, curries, and juices.</p>
+        <button onclick="addToCart('Farm-Fresh Organic Leaves (500g)', 149, 3.50)" class="btn btn-primary" style="width:100%;">
+          Add Fresh Leaves to Cart
+        </button>
+      </div>
+
+      <div class="product-card">
+        <span class="product-badge">HERBAL TEA BLEND</span>
+        <h3 class="product-title">Dried White Moringa Flowers (100g)</h3>
+        <div class="product-price">₹249 / $5.99</div>
+        <p class="product-desc">Hand-picked white Moringa blossoms. Naturally sweet nectar flavor for calming bedtime herbal tea.</p>
+        <button onclick="addToCart('Dried Moringa Flowers (100g)', 249, 5.99)" class="btn btn-primary" style="width:100%;">
+          Add Flowers to Cart
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Slide-out Shopping Cart Drawer -->
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3 style="color:var(--text-main); font-size:1.25rem;">🛒 Your Shopping Cart</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItemsContainer">
+      <!-- Items populated by JS -->
+    </div>
+    <div class="cart-footer">
+      <div style="display:flex; justify-content:space-between; margin-bottom:1rem; font-weight:700;">
+        <span style="color:var(--text-muted);">Total Amount:</span>
+        <span id="cartTotalINR" style="color:var(--accent-olive-logo); font-size:1.3rem;">₹0</span>
+      </div>
+      <button onclick="checkoutSimulate()" class="btn btn-primary" style="width:100%;">
+        Proceed to Checkout
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer style="background:var(--bg-secondary); border-t:1px solid var(--border-color); padding:3rem 2rem; text-align:center; color:var(--text-muted); font-size:0.875rem;">
+    <div style="max-width:1280px; margin:0 auto;">
+      <h3 style="color:var(--text-main); margin-bottom:0.3rem; font-weight:800;">🌿 MORINGA HOUSE</h3>
+      <p style="color:var(--accent-olive-logo); font-weight:700; margin-bottom:1rem;">BE HEALTHY, CHOOSE MORINGA</p>
+      <p style="margin-bottom:1.5rem;">Empowering Health Globally with Pure Indian Superfoods & Zero-Waste Moringa Agriculture.</p>
+      <p style="font-size:0.8rem;">© 2026 MORINGA HOUSE. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
